@@ -176,6 +176,72 @@ nav a:hover {
   font-size: .95rem;
 }
 
+
+/* =========================================
+   sticky BUTTONS
+========================================= */
+
+
+/* Sticky WhatsApp and Call Buttons */
+
+.sticky-contact {
+    position: fixed;
+    right: 22px;
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 9999;
+    color: #ffffff;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.22);
+    transition: transform 0.3s ease;
+}
+
+.sticky-contact:hover {
+    transform: scale(1.1);
+}
+
+.whatsapp-btn {
+    bottom: 25px;
+    background: #25D366;
+}
+
+.whatsapp-btn img {
+    width: 29px;
+    height: 29px;
+}
+
+.call-btn {
+    bottom: 92px;
+    background: #2087C5;
+}
+
+.call-btn svg {
+    width: 27px;
+    height: 27px;
+}
+
+/* Mobile positioning */
+
+@media screen and (max-width: 480px) {
+    .sticky-contact {
+        right: 15px;
+        width: 48px;
+        height: 48px;
+    }
+
+    .whatsapp-btn {
+        bottom: 18px;
+    }
+
+    .call-btn {
+        bottom: 78px;
+    }
+}
+
+
 /* =========================================
    BUTTONS
 ========================================= */
@@ -254,7 +320,7 @@ nav a:hover {
     gap: 8px;
     margin-top: 22px;
     padding: 10px 16px;
-    background: rgba(255, 255, 255, 0.85);
+    background: rgba(93, 83, 83, 0.85);
     border: 1px solid #c8e0ed;
     border-radius: 8px;
     color: #17344b;
@@ -268,15 +334,16 @@ nav a:hover {
     justify-content: center;
     width: 22px;
     height: 22px;
-    background: #2087c5;
+    background: #2c7eb1;
     color: white;
     border-radius: 50%;
     font-size: 13px;
     font-weight: 700;
 }
 
+
 .hero-gstin strong {
-    color: #2087c5;
+    color: #d4dde2;
     font-weight: 800;
     letter-spacing: 0.6px;
 }
@@ -844,6 +911,14 @@ footer {
   background: #eaf3f8;
   padding: 90px 0;
 }
+.about h1 {
+  font-family: 'Bricolage Grotesque', sans-serif;
+  font-size: 36px;
+  color: #17344b;
+  margin-bottom: 25px;
+  text-align: center;
+  padding-left: 10%;
+}
 
 .about-container {
   display: grid;
@@ -883,9 +958,11 @@ footer {
 
 .section-label {
   color: #2087c5;
-  font-size: 25px;
+  font-size: 36px;
   font-weight: 700;
   letter-spacing: 2px;
+  display: flex;
+  justify-items: center;
 }
 
 .about-features {
@@ -1260,7 +1337,7 @@ footer {
   margin-top: 8px;
   padding: 12px 20px;
   background: #2087c5;
-  color:white;
+  color:rgb(255, 255, 255);
   text-decoration: none;
   border-radius: 6px;
   font-size: 13px;
@@ -1271,7 +1348,6 @@ footer {
 .gstin:hover {
   background: #35a9e5;
   transform: translateY(-3px);
-}
 }
 
 
@@ -1603,13 +1679,6 @@ footer {
     }
 }
 
-
-
-
-
-
-
-
 /* =====================================
    RESPONSIVE FOOTER
 ===================================== */
@@ -1674,11 +1743,9 @@ video {
   padding-right: 0;
 }
 
-/* Sticky navigation */
+/* Normal navigation */
 header.site-header {
-  position: sticky;
-  top: 0;
-  z-index: 1000;
+  position: relative;
   width: 100%;
   height: auto;
   min-height: 78px;
